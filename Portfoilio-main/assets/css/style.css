@@ -566,6 +566,32 @@ img {
   font-weight: 700;
 }
 
+.work__card-tech {
+  color: #d20db4;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  margin: -0.35rem 0 0.85rem;
+}
+
+.work__placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: #8a8f98;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.work__placeholder i {
+  font-size: 3.5rem;
+  color: #d20db4;
+  opacity: 0.75;
+}
+
 .work__card-description {
   color: #333333;
   text-align: justify;
