@@ -302,6 +302,61 @@ img {
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 
+
+/* ===== ABOUT CARD (Modern) ===== */
+.about-card {
+  max-width: 1050px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid rgba(210, 13, 180, 0.12);
+  border-radius: 24px;
+  box-shadow: 0 18px 45px rgba(30, 20, 60, 0.10);
+  overflow: hidden;
+}
+.about-card__top {
+  display: flex; flex-direction: column; align-items: center; gap: 1.5rem;
+  padding: 2.5rem 1.5rem; text-align: center;
+  background: linear-gradient(135deg, rgba(210, 13, 180, 0.07), rgba(12, 173, 213, 0.07));
+}
+.about-photo { position: relative; width: 180px; height: 180px; flex: none; }
+.about-photo img {
+  width: 100%; height: 100%; object-fit: cover; object-position: top center;
+  border-radius: 50%; border: 5px solid #fff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18); position: relative; z-index: 1;
+}
+.about-photo__ring {
+  position: absolute; inset: -10px; border-radius: 50%;
+  background: conic-gradient(from 180deg, rgb(210, 13, 180), rgb(12, 173, 213), rgb(210, 13, 180));
+  z-index: 0; animation: aboutSpin 12s linear infinite;
+}
+@keyframes aboutSpin { to { transform: rotate(360deg); } }
+.about-role {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: linear-gradient(135deg, rgb(210, 13, 180), rgb(12, 173, 213));
+  color: #fff; border-radius: 50px; padding: 7px 16px;
+  font-size: 0.85rem; font-weight: 700; letter-spacing: 0.03em; margin-bottom: 0.8rem;
+}
+.about-card__identity h2 { text-align: center; margin-bottom: 0.6rem; }
+.about-location { color: #666; font-weight: 500; font-size: 0.92rem; margin-bottom: 1rem; }
+.about-card__identity .about__text {
+  text-align: center !important; max-width: 720px; margin: 0 auto; line-height: 1.75; color: #555;
+}
+.skills-panel { padding: 2.25rem 1.5rem 2.5rem; }
+.skills-panel__title {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  color: var(--second-color); font-size: 1.25rem; margin-bottom: 1.5rem;
+}
+.skills-panel__title i { color: rgb(210, 13, 180); }
+.skills-panel .skills-groups { gap: 1.25rem; max-width: 900px; margin: 0 auto; }
+.skills-panel .skill-group { text-align: center; }
+.skills-panel .skills-grid { justify-content: center; margin-top: 0.5rem; gap: 9px; }
+.skills-panel .skill-badge { background: #fff; border-color: rgba(210, 13, 180, 0.25); }
+@media screen and (min-width: 768px) {
+  .about-card__top { flex-direction: row; text-align: left; padding: 3rem; gap: 3rem; }
+  .about-card__identity h2, .about-card__identity .about__text { text-align: left !important; }
+  .skills-panel { padding: 2.5rem 3rem 3rem; }
+}
+
 /* ===== SKILLS =====*/
 #services{
   color: rgb(203, 22, 239);

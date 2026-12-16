@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <link rel="stylesheet" href="assets/css/style.css?v=2.0">
+        <link rel="stylesheet" href="assets/css/style.css?v=2.2">
 
         <!-- =====BOX ICONS===== -->
         <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
@@ -62,20 +62,25 @@
             </section>
 
             <!--===== ABOUT =====-->
-            <section class="about section " id="about">
-               <h1 class="sub-title"><span class="underline">About Me</span></h1>
+            <section class="about section" id="about">
+                <h1 class="sub-title"><span class="underline">About Me</span></h1>
 
-                <div class="about__container bd-grid">
-                    <div class="about__img">
-                        <img src="assets/img/Adarsh_photo.jpeg" alt="">
+                <div class="about-card">
+                    <div class="about-card__top">
+                        <div class="about-photo">
+                            <img src="assets/img/Adarsh_photo.jpeg" alt="Adarsh Kasaragod">
+                            <span class="about-photo__ring"></span>
+                        </div>
+                        <div class="about-card__identity">
+                            <span class="about-role"><i class='bx bx-code-alt'></i> Full Stack Developer</span>
+                            <h2 class="about__subtitle">I'm ADARSH KASARAGOD</h2>
+                            <p class="about-location"><i class='bx bx-map'></i> Mangaluru, Karnataka <span>&nbsp;|&nbsp;</span> Open to Bengaluru &amp; Kerala</p>
+                            <p class="about__text">Master of Computer Applications graduate with hands-on experience building, deploying and maintaining web applications. I enjoy turning ideas into reliable full-stack features, solving problems with clear communication, and growing in collaborative teams.</p>
+                        </div>
                     </div>
-                    
-                    <div>
-                        <h2 class="about__subtitle">I'm ADARSH KASARAGOD</h2>
-                        <p style="color: #666; margin-bottom: 15px; font-weight: 500;"><i class='bx bx-map'></i> Mangaluru, Karnataka | Open to relocate to Bengaluru & Kerala</p>
-                        <p class="about__text"style="text-align:justify;">Master of Computer Applications graduate seeking a Full Stack Developer role. Experienced in building, deploying and maintaining web applications through academic projects and an internship. Strong problem-solving and communication skills, with proven experience leading teams and events. A fast learner who enjoys building features from start to finish and is eager to grow in a collaborative environment.
-                        </p>   
-                        <h3 class="about__subtitle" style="font-size:1.2rem; margin-top:24px; text-align:left;">Technical Skills</h3>
+
+                    <div class="skills-panel">
+                        <h3 class="skills-panel__title"><i class='bx bx-brain'></i> Technical Skills</h3>
                         <div class="skills-groups">
                             <div class="skill-group">
                                 <span class="skill-group__label">Languages</span>
@@ -128,7 +133,7 @@
                                 </div>
                             </div>
                         </div>
-                    </div>                                   
+                    </div>
                 </div>
             </section>
 
@@ -184,7 +189,7 @@
                     <div class="work__card work__img">
                         <div class="work__img-wrapper"><img src="assets/img/icon2.jpeg" alt="GamePulse ? Cricket Coach Pro"></div>
                         <div class="work__card-content">
-                            <h3 class="work__card-title">GamePulse ? Cricket Coach Pro Analytics System</h3>
+                            <h3 class="work__card-title">GamePulse: Cricket Coach Pro Analytics System</h3>
                             <p class="work__card-tech">Python, Flask, NumPy</p>
                             <p class="work__card-description">Flask analytics platform with player statistics, form trends, weighted next-match score prediction and an LLM chat assistant. The paper won Best Paper at TechPrints 10.0.</p>
                             <div class="work__actions"><a href="https://github.com/Adarsh-Kasaragod/Gamepulse" target="_blank" rel="noopener noreferrer"><button type="button" class="work__btn">Code</button></a></div>
@@ -204,7 +209,7 @@
                     <div class="work__card work__img">
                         <div class="work__img-wrapper placeholder-tech"><div class="work__placeholder"><i class='bx bx-recycle'></i><span>MERN Stack</span></div></div>
                         <div class="work__card-content">
-                            <h3 class="work__card-title">eCircular ? Circular Management System</h3>
+                            <h3 class="work__card-title">eCircular: Circular Management System</h3>
                             <p class="work__card-tech">React, Node.js, Express.js, MongoDB</p>
                             <p class="work__card-description">Full-stack circular system with JWT login, hashed passwords, file uploads and email alerts. REST API with Node.js, Express and MongoDB plus a React frontend using Axios.</p>
                             <div class="work__actions"></div>
@@ -234,7 +239,7 @@
                     <div class="work__card work__img work-hidden">
                         <div class="work__img-wrapper"><img src="assets/img/deepfashion.png" alt="DeepFashion"></div>
                         <div class="work__card-content">
-                            <h3 class="work__card-title">DeepFashion ? Fashion Recognition</h3>
+                            <h3 class="work__card-title">DeepFashion: Fashion Recognition</h3>
                             <p class="work__card-tech">Python, Flask, DeepFashion2, OpenCV</p>
                             <p class="work__card-description">AI-based fashion recognition system that identifies clothing items in uploaded images and suggests related apparel using deep learning.</p>
                             <div class="work__actions"><a href="https://github.com/Adarsh-Kasaragod/Deepfashionspr" target="_blank" rel="noopener noreferrer"><button type="button" class="work__btn">Code</button></a></div>
@@ -254,7 +259,7 @@
                     <div class="work__card work__img work-hidden">
                         <div class="work__img-wrapper placeholder-tech"><div class="work__placeholder"><i class='bx bx-calendar-event'></i><span>JavaScript</span></div></div>
                         <div class="work__card-content">
-                            <h3 class="work__card-title">Sangam ? College Events Portal</h3>
+                            <h3 class="work__card-title">Sangam: College Events Portal</h3>
                             <p class="work__card-tech">JavaScript, PHP, MySQL</p>
                             <p class="work__card-description">Campus events portal with event discovery, registration, a secure admin dashboard and tracking for college workshops, seminars and tech fests.</p>
                             <div class="work__actions"><a href="https://github.com/Adarsh-Kasaragod/sangam" target="_blank" rel="noopener noreferrer"><button type="button" class="work__btn">Code</button></a></div>
