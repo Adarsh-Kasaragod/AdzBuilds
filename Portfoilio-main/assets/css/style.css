@@ -739,6 +739,10 @@ img {
   margin-bottom: 0;
 }
 
+.work-hidden {
+  display: none;
+}
+
 .cert-hidden {
   display: none;
 }

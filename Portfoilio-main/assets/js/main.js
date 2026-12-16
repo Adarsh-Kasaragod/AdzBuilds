@@ -116,3 +116,20 @@ function closeLightbox(event) {
         lightbox.style.display = 'none';
     }, 300);
 }
+
+
+/*===== SHOW MORE PROJECTS =====*/
+function toggleWork() {
+    const hiddenWork = document.querySelectorAll('.work-hidden')
+    const btn = document.getElementById('showMoreWork')
+    const isExpanded = btn.classList.contains('expanded')
+
+    hiddenWork.forEach(card => {
+        card.style.display = isExpanded ? 'none' : 'flex'
+    })
+
+    btn.classList.toggle('expanded')
+    btn.innerHTML = isExpanded
+        ? "<i class='bx bx-chevron-down'></i> Show More"
+        : "<i class='bx bx-chevron-up'></i> Show Less"
+}
