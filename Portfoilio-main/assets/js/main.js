@@ -127,6 +127,7 @@ function toggleWork() {
     hiddenWork.forEach(card => {
         card.style.display = isExpanded ? 'none' : 'flex'
     })
+    if (!isExpanded && hiddenWork[0]) hiddenWork[0].scrollIntoView({behavior:'smooth', block:'center'})
 
     btn.classList.toggle('expanded')
     btn.innerHTML = isExpanded
