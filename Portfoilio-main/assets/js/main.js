@@ -66,7 +66,7 @@ const sr = ScrollReveal({
 sr.reveal('.home__data, .about__img, .skills__subtitle, .skills__text',{}); 
 sr.reveal('.home__img, .about__subtitle, .about__text, .skills__img',{delay: 400}); 
 sr.reveal('.home__social-icon',{ interval: 200}); 
-sr.reveal('.skills__data, .work__img, .contact__input',{interval: 200}); 
+sr.reveal('.skills__data, .work__img:not(.work-hidden), .contact__input',{interval: 200}); 
 function downloadFile() {
     const link = document.createElement('a');
     link.href = 'assets/img/Athul-resume.jpg';
@@ -126,6 +126,7 @@ function toggleWork() {
 
     hiddenWork.forEach(card => {
         card.style.display = isExpanded ? 'none' : 'flex'
+        if (!isExpanded) { card.style.opacity = '1'; card.style.transform = 'none' }
     })
     if (!isExpanded && hiddenWork[0]) hiddenWork[0].scrollIntoView({behavior:'smooth', block:'center'})
 
