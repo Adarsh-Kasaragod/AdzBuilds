@@ -88,7 +88,7 @@ function toggleCerts() {
 
     btn.classList.toggle('expanded')
     btn.innerHTML = isExpanded
-        ? "<i class='bx bx-chevron-down'></i> Show More"
+        ? "<i class='bx bx-chevron-down'></i> Show More Projects"
         : "<i class='bx bx-chevron-up'></i> Show Less"
 }
 
@@ -130,6 +130,6 @@ function toggleWork() {
 
     btn.classList.toggle('expanded')
     btn.innerHTML = isExpanded
-        ? "<i class='bx bx-chevron-down'></i> Show More"
+        ? "<i class='bx bx-chevron-down'></i> Show More Projects"
         : "<i class='bx bx-chevron-up'></i> Show Less"
 }
